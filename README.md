@@ -39,7 +39,7 @@ The original target variable (`num`) contains values ranging from 0 to 4. It was
 
 Access the deployed application here:
 
-[Heart Disease Prediction App](https://YOUR-APP-NAME.streamlit.app)
+[Heart Disease Prediction App](https://projectmilestone2app-uybjueyzu4mhvtezfqclkj.streamlit.app/)
 
 ## Application Features
 
